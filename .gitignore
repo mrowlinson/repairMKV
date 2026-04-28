@@ -1,0 +1,16 @@
+# Working scratch directory — large binaries, intermediate files
+work/
+
+# Generic intermediates
+*.yuv
+*.bin
+*.hevc
+*.eac3
+*.h265
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
